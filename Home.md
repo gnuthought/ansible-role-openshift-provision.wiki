@@ -1,3 +1,7 @@
+# Slack
+
+https://openshift-provision.slack.com/messages/CGT87EPTN/
+
 # Project Trello Board
 https://trello.com/b/icRRuDUS/openshift-provision
 
