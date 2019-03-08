@@ -1,6 +1,6 @@
 # Slack
 
-https://openshift-provision.slack.com/messages/CGT87EPTN/
+https://openshift-provision.slack.com/
 
 # Project Trello Board
 https://trello.com/b/icRRuDUS/openshift-provision
